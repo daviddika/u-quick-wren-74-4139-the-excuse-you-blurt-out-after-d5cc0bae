@@ -39,7 +39,9 @@ if (text.length > 140) {
   process.exit(1);
 }
 if (/[\r\n]/.test(text)) {
-  console.error("error: line must be exactly one line (no embedded newline)");
+  console.error(
+    "error: line must be exactly one line (no embedded newline or carriage return — split it into a single line first)",
+  );
   process.exit(1);
 }
 
